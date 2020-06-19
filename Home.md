@@ -1,5 +1,6 @@
 * [Supported formats](https://github.com/LouisErigHerve/dsd/wiki/Supported-formats)
-* Installation
-* Operation
-* Bug reports
-* Contributing
+* [Installation](https://github.com/LouisErigHerve/dsd/wiki/Installation)
+* [Operation](https://github.com/LouisErigHerve/dsd/wiki/Installation)
+* [Bug reports](https://github.com/LouisErigHerve/dsd/wiki/Bug-reports)
+* [Contributing](https://github.com/LouisErigHerve/dsd/wiki/Contributing)
+* [Download binaries for Windows/Cygwin](https://www.1geniesup.fr/index.php/dsd)
