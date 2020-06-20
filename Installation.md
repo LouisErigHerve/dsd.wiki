@@ -36,7 +36,7 @@ On Windows users may compile DSD by using Cygwin (working on both x86 and x64 ve
 * libsndfile libraries
 * lapack libraries
 * fftw3 libraries
-* And all other dependencies (automatically added by the Cygwin setup program)
+* And all others dependencies (automatically added by the Cygwin setup program)
 
 ### Dependency installation on OSX:
 
