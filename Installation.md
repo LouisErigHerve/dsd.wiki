@@ -1,5 +1,3 @@
-Coming soon...
-
 ## From Ubuntu PPA
 
 [Jared Szechy](https://github.com/szechyjs) offer a prebuilt package of its DSD version to install from the PPA on Ubuntu 18.04.
@@ -15,13 +13,30 @@ DSD should easily compile on any Linux or *BSD system with gcc. There are some d
 
 On Windows users may compile DSD by using Cygwin (working on both x86 and x64 versions).
 
-### Requirements
+### Requirements (global)
 
     cmake
+    make
     mbelib
     sndfile
     itpp (IT++) >= v4.3
     portaudio (optional, improves audio support)
+
+### Adding Requirements for Cygwin
+
+    automake
+    gcc-core
+    gcc-g++
+    colorgcc
+    libgcc libraries
+    git
+    wget
+    zip
+    unzip
+    libsndfile libraries
+    lapack libraries
+    fftw3 libraries
+    An all dependencies (automatically added by the Cygwin setup program)
 
 ### Dependency installation on OSX:
 
@@ -60,7 +75,7 @@ On Windows users may compile DSD by using Cygwin (working on both x86 and x64 ve
 
 ### mbelib install instructions:
 
-mbelib README
+[mbelib README](https://github.com/LouisErigHerve/mbelib/blob/master/README.md)
 
 ### DSD building instructions:
 
