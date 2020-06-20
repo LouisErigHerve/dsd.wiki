@@ -15,28 +15,28 @@ On Windows users may compile DSD by using Cygwin (working on both x86 and x64 ve
 
 ### Requirements (global)
 
-    cmake
-    make
-    mbelib
-    sndfile
-    itpp (IT++) >= v4.3
-    portaudio (optional, improves audio support)
+* cmake
+* make
+* mbelib
+* sndfile
+* itpp (IT++) >= v4.3
+* portaudio (optional, improves audio support)
 
 ### Adding Requirements for Cygwin
 
-    automake
-    gcc-core
-    gcc-g++
-    colorgcc
-    libgcc libraries
-    git
-    wget
-    zip
-    unzip
-    libsndfile libraries
-    lapack libraries
-    fftw3 libraries
-    An all dependencies (automatically added by the Cygwin setup program)
+* automake
+* gcc-core
+* gcc-g++
+* colorgcc
+* libgcc libraries
+* git
+* wget
+* zip
+* unzip
+* libsndfile libraries
+* lapack libraries
+* fftw3 libraries
+* And all other dependencies (automatically added by the Cygwin setup program)
 
 ### Dependency installation on OSX:
 
