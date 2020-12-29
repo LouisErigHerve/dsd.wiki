@@ -7,7 +7,20 @@ This is NOT the same version than the current repository but installation instru
     sudo apt-get update
     sudo apt-get install dsd
 
-## From Source
+## Cygwin compiled binaries versions for Window
+
+I already compile some versions for Widows, you can found them here : [DSD for Windows - 1GénieSup](https://www.1geniesup.fr/index.php/dsd)
+
+## From Source (by following YouTube video tutorials)
+[Part 1 - Cygwin packages install](https://youtu.be/BsoWigPVyPk)
+
+[Part 2 - IT++ and MBELIB install](https://youtu.be/4nZNPmjDX5g)
+
+[Part 3 - Compile and install DSD](https://youtu.be/gLxuADV-1cA)
+
+[Part 4 - How to use DSD](https://youtu.be/vko8_7NJSqw)
+
+## From Source (by your own)
 
 DSD should easily compile on any Linux or *BSD system with gcc. There are some debugging/development options in config.h that normal users will want to leave disabled as they can severely impact performance.
 
@@ -79,7 +92,7 @@ On Windows users may compile DSD by using Cygwin (working on both x86 and x64 ve
 
 ### DSD building instructions:
 
-    git clone <URL of git repository>   # Something like: git@github.com:USERNAME/dsd.git
+    git clone https://github.com/LouisErigHerve/dsd.git   # Clone repository
     cd dsd                              # Move into source folder
     mkdir build                         # Create build directory
     cd build                            # Move to build directory
